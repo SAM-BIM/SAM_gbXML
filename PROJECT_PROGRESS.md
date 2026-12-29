@@ -1,5 +1,14 @@
 # Project Progress - SAM_gbXML (2026-Q4)
 
+## Q4 release merged into master (SAM_gbXML#15) - 2026-12-29
+
+- **PR/status:** [SAM_gbXML#15](https://github.com/SAM-BIM/SAM_gbXML/pull/15) merged into `master` at `082773e6833b3306259c9098bd326c9e67212d27` on 2026-12-29.
+- **Work:** promoted `release/2026-Q4` (`1ccef666a6c8c8faca012f1f7c4d0973b491c7ce`) into `master` with a merge commit. The merge tree equals the release tree.
+- **Decisions:** the release branch is `sow/2026-Q4` without the internal agent and continuity files; other internal-looking documentation is retained, and non-essential documentation housekeeping is deferred to Q1 (owner, 2026-12-29).
+- **Validation:** push-to-`master` runs on the merge commit: [Build (Windows) success](https://github.com/SAM-BIM/SAM_gbXML/actions/runs/52542311014).
+- **Remaining gaps:** Not done, as instructed: installer, tags, publication, deployment, quarter freeze, Q1 bootstrap. `sow/2026-Q4` and `release/2026-Q4` are kept.
+- **Follow-up:** none for this merge. Installer, tags and publication remain a separate owner decision.
+
 ## Q4 agent instructions rollout closeout - 2026-10-12
 
 - SAM-BIM/SAM_gbXML#13 merged as `c6de2c9f7978fe521799e57b47342e754de19748` (merge commit pinned to approved head `acc762baf7fa3efa3832d076ca5cc3f7c1b7c30a`; base `sow/2026-Q4` `6408cdae9dc33407e10efb061a650e35e6d54912`; validated content `1cfb975d1de3e0f5aec5dd50bf9bca4b071aed7c`). Owner-authorized 2026-10-12 after an independent review (`AGENT_ROLLOUT_REVIEW_2026-10-12.md`, local to the owner's workspace, not committed).
